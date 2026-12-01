@@ -1,0 +1,30 @@
+/* 图片永久链接映射：由 lark-cli drive +html-image-upload 生成；本地开发回退 assets/img/ */
+window.IMGS = {
+  "QTE演示": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KHrwbTyrPoKD5axUBmZc0z9Nnhf",
+  "上线海报_十位女主": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QFJEbRYW2ojXbTxmnDecM23VnCX",
+  "主菜单_女主": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VvVcbeFPOorGcAxCU6vcKmn6nJg",
+  "修改器_属性": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/W5DjbKw2HoZRhJxDjJUcCiUqnEc",
+  "修改器_物品面板": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WMoebyL2bo9gGMxVQdpcIxO0nSd",
+  "办公室互动": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZVy3bjmsJojoOVxNwZdca81Pngy",
+  "包租婆": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HdeybDgLzog2IZxkvcfcVEm2nNh",
+  "吸血鬼_教堂": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EicHbfrMzov9Ykx2n6GcZTY1ntc",
+  "喝酒系统": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N2YkbwAkKof7jqxENEgcjmd2n8i",
+  "地图_实机Day2_社区指南": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QS5VbrmApoNspTxuBWwcjashnff",
+  "城中村出租屋": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Oa4abuzhEoB1dExpPQGcmDiCneb",
+  "城市大地图_Day5": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AB4jbwQrkoknKSxQEAkc7vsenSf",
+  "妹妹_校服": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/D7QsbXEwho5rPvxibEGcvqhbnle",
+  "妹妹被欺负": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UtF3bDvFEoU8Sfxj2rLcNeAJnIc",
+  "婚礼结局": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/INeabEbcro9eSbxgLrNcA2uqnHc",
+  "实验室": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Zy3XbGW58ozBQ2xLJuBcKrjpnAf",
+  "属性面板": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WA8KbG7MGotJnOxYvFqcYrtCnZg",
+  "战斗技能标注": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FFU5bYAssoOVtxxk2aCcx4wnnue",
+  "战斗界面": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QngLb0d5UoyQ0HxyCTZcGc4anPf",
+  "服装店": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OQLabMSinozuqrxD90McM7Qgn1b",
+  "标题Logo": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QiGEbm7ado4HoIxUETwcmZDpn1S",
+  "模特李青铜": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Z2kMbFRJWoA1SkxsslxcKODIn1f",
+  "群像封面": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MzIwbdvZQoFgEmx2t1cc0kzgnFb",
+  "选择界面_新世界": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ei3wbFAwToUCTcx8YR1cqg49nyb",
+  "酒吧老板娘与大哥": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HNUrbaGbMo9d2mxQHamcDNA3nEg",
+};
+window.img = function(n){ if(!n) return ''; var k = String(n).replace(/\.(jpg|jpeg|png|webp)$/i,''); return window.IMGS[k] ? window.IMGS[k] : ('assets/img/' + n); };
+const img = window.img;
